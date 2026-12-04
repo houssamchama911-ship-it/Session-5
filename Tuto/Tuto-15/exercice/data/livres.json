@@ -1,0 +1,42 @@
+[
+  {
+    "id": 1,
+    "titre": "L'Étranger",
+    "auteur": "Albert Camus",
+    "categorie": "Roman",
+    "annee_publication": 1942,
+    "disponible": true
+  },
+  {
+    "id": 2,
+    "titre": "1984",
+    "auteur": "George Orwell",
+    "categorie": "Science-Fiction",
+    "annee_publication": 1949,
+    "disponible": false
+  },
+  {
+    "id": 3,
+    "titre": "Le Petit Prince",
+    "auteur": "Antoine de Saint-Exupéry",
+    "categorie": "Conte",
+    "annee_publication": 1943,
+    "disponible": true
+  },
+  {
+    "id": 4,
+    "titre": "Clean Code",
+    "auteur": "Robert C. Martin",
+    "categorie": "Informatique",
+    "annee_publication": 2008,
+    "disponible": true
+  },
+  {
+    "id": 5,
+    "titre": "Les Misérables",
+    "auteur": "Victor Hugo",
+    "categorie": "Classique",
+    "annee_publication": 1862,
+    "disponible": false
+  }
+]
