@@ -1,0 +1,2 @@
+
+- ***Définition en une phrase :*** MySQL est un système de gestion de base de données relationnelle (SGBDR) libre qui stocke les données de manière structurée et permanente sous forme de tables interrogeables grâce au langage SQL.

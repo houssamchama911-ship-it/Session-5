@@ -1,0 +1,1 @@
+- ***Problème résolu pour le projet :*** Contrairement aux tableaux PHP stockés temporairement en mémoire vive (RAM) qui s’effacent à la fermeture ou au redémarrage du serveur, MySQL assure la persistance des articles et des auteurs sur disque tout en permettant de les manipuler de façon sécurisée depuis PHP via l’extension PDO.
